@@ -7,8 +7,8 @@ Deterministic, no network, no randomness: every run writes the same line.
 import os
 
 ENTRY = (
-    "Build it classic: steamed soft bun, 45g thin beef seared 90s/side, "
-    "molten American cheese, 2 pickles, diced onion, ketchup, mustard; wrap 60s to meld."
+    "Steam soft bun 10s; sear 45g thin beef patty 90s/side at 210C, salt+pepper, "
+    "melt American cheese; 2 pickles, 5g diced onion, 10g ketchup, 5g mustard; wrap 60s."
 )
 
 
